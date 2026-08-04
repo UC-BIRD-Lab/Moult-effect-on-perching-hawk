@@ -18,7 +18,7 @@ Birds periodically replace feathers through a process known as moult, often resu
 ```bibtex
 @article{,
   title   = {Tuning for feather loss: wing–tail kinematic adjustments of a moulting red-tailed hawk during perching flight},
-  author  = {Martinez-Carmena A. Hawkins M.G., Harvey C.},
+  author  = {Martinez-Carmena A. and Hawkins M.G. and Harvey C.},
   journal = {Journal of the Royal Society Interface},
   year    = {2026},
   doi     = {10.1098/rsif.2025.1082}
