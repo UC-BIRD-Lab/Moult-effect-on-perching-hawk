@@ -1,7 +1,7 @@
 # Tuning for feather loss: wing–tail kinematic adjustments of a moulting red-tailed hawk during perching flight
 **Journal of the Royal Society Interface**, 2026 — [Paper](https://royalsocietypublishing.org/rsif/article/23/239/20251082/482116/Tuning-for-feather-loss-wing-tail-kinematic)
 
-Alfonso Martinez Carmena><sup>1</sup>, Michelle G. Hawkins<sup>2</sup>, Christina Harvey<sup>1*</sup>
+Alfonso Martinez Carmena<sup>1</sup>, Michelle G. Hawkins<sup>2</sup>, Christina Harvey<sup>1*</sup>
 
 <sup>1</sup>*UC Davis, Department of Mechanical and Aerospace Engineering*, <sup>2</sup>*UC Davis, School of Veterinary Medicine*  
 <sup>\*</sup>*Corresponding author*
