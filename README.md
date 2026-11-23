@@ -3,7 +3,9 @@
 
 Alfonso Martinez Carmena<sup>1</sup>, Michelle G. Hawkins<sup>2</sup>, Christina Harvey<sup>1*</sup>
 
-<sup>1</sup>*UC Davis, Department of Mechanical and Aerospace Engineering*, <sup>2</sup>*UC Davis, School of Veterinary Medicine*  
+<sup>1</sup>*University of California, Davis, Department of Mechanical and Aerospace Engineering*  
+<sup>2</sup>*University of California, Davis, School of Veterinary Medicine*  
+
 <sup>\*</sup>*Corresponding author*
 
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/b75b4e6b-d647-4776-aef5-f06a77af7963" />
